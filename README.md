@@ -12,6 +12,12 @@ An Android app that tracks daily food intake and exercise, plus an end-of-day en
 - Export and share the 3 SQLite tables (Category, DailyIntake, EnergyLevel) as CSV files
 - Local storage using SQLite
 
+## Screenshots
+
+| Category & Daily Intake | Energy Level & Calendar | Share Files |
+| --- | --- | --- |
+| ![Category and Daily Intake demo](docs/screenshots/category-and-daily-intake.gif) | ![Energy Level and Calendar demo](docs/screenshots/energy-level-and-calendar.gif) | ![Share Files demo](docs/screenshots/share-files.gif) |
+
 ## Tech / Platform
 - Java, Android (Android Studio 3.5 project)
 - Min SDK 15 (Android 4.0.3) / Target SDK 29
